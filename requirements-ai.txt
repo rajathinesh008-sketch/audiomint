@@ -1,0 +1,20 @@
+# Optional heavy dependencies for real model inference.
+#
+# The application runs without these packages in heuristic mode.  Install only
+# the engines you need; each stage records whether the real engine or the
+# deterministic fallback produced its result.
+#
+# faster-whisper and openai-whisper are alternative speech engines.
+faster-whisper>=1.1
+# openai-whisper>=20240930
+#
+# Audio Spectrogram Transformer sound-event classification.
+torch>=2.4
+transformers>=4.46
+#
+# Music and source-separation analysis.
+librosa>=0.10
+demucs>=4.0
+#
+# FFmpeg binary for formats that soundfile cannot decode.
+imageio-ffmpeg>=0.5
